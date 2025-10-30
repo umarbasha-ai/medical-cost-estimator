@@ -21,17 +21,14 @@ This project predicts medical insurance charges based on patient attributes like
 ---
 
 ## 📁 Folder Structure
-medical-cost-estimator/ ├── data/ │   └── insurance.csv ├── src/ │   └── medical_cost_estimator.py ├── visuals/ │   └── model_comparison_r2.png ├── README.md ├── requirements.txt └── 
 
+medical-cost-estimator/ 
+├── data/ │   └── insurance.csv 
+├── src/ │   └── medical_cost_estimator.py 
+├── visuals/ │   └── model_comparison_r2.png 
+├── README.md 
+├── requirements.txt 
 
----
-
-## 🚀 How to Run
-
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/your-username/medical-cost-estimator.git
-   cd medical-cost-estimator
 
 ---
 
@@ -42,13 +39,14 @@ medical-cost-estimator/ ├── data/ │   └── insurance.csv ├── 
    git clone https://github.com/umarbasha-ai/medical-cost-estimator
    cd medical-cost-estimator
 
-   ```bash
 2. Install dependencies:
-    pip install -r requirements.txt
-    
    ```bash
-3. Run the script:
-    python src/medical_cost_estimator.py
+   pip install -r requirements.txt
     
+4. Run the script:
+   ```bash
+   python src/medical_cost_estimator.py
+    
+
 
 
